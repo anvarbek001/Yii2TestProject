@@ -1,0 +1,22 @@
+<?php
+return [
+    'Project' => 'Project',
+    'Home' => 'Home',
+    'About' => 'About Us',
+    'Contact' => 'Contact',
+    'Login' => 'Login',
+    'Signup' => 'Sign Up',
+    'Logout' => 'Logout',
+    'Posts' => 'Posts',
+    'Created' => 'Created',
+    'Add Comment' => 'Add Comment',
+    'Comments' => 'Comments',
+    'Before' => 'Before',
+    'No Comments' => 'No Comments',
+    'Added Comment' => 'Added Comment',
+    'More about' => 'More about',
+    'Our main goal' => "Our main goal is to provide our users with a reliable, secure, and fast web service. We pay attention to every detail and constantly improve the system's performance, data security, and user experience.",
+    'Our goal' => 'Our goal',
+    'Please fill' => 'Please fill in all fields to register',
+    'Fill in all' => 'Fill in all fields to enter:',
+];
